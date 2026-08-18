@@ -2,7 +2,11 @@
 
 **When tariffs rise, where do firms absorb the pressure?** This paper studies how trade-policy exposure maps into corporate tax-base outcomes, and how that relationship changes when the institutional environment changes.
 
-[**Explore the research microsite**](https://garroshub.github.io/trade_policy_adjustment_margins/) · [**View the poster**](assets/poster.png) · [**DOI: 10.1002/mde.70150**](https://doi.org/10.1002/mde.70150)
+[**Explore the research microsite**](https://garroshub.github.io/trade_policy_adjustment_margins/) · [**DOI: 10.1002/mde.70150**](https://doi.org/10.1002/mde.70150)
+
+<p align="center">
+  <img src="assets/poster.png" alt="Research poster for Trade-Policy Exposure and Managerial Adjustment Margins" width="100%">
+</p>
 
 ## The question
 
