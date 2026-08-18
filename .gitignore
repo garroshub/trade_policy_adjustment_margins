@@ -1,0 +1,12 @@
+*.tmp
+*.bak
+*.log
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+__verify_*
+*_verify.*
+*test*
+*temp*
+
